@@ -1,0 +1,12 @@
+# Секреты и локальные артефакты
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+local-data/
+private/
