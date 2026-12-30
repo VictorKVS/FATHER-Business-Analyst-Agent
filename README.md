@@ -23,3 +23,6 @@
 PM → Business Analyst → SA-1 → Architect → SA-2 → исполнители FATHER → QA/POLYGON. Обратная связь по причине дефекта; допуск владельца обязателен. [FATHER Engineering Loop](https://github.com/VictorKVS/FATHER-Agent-Reference-Architecture/blob/a02d31b3fed8bde99d725441b955fd467a7c7063/standards/FTR-ENG-LOOP-001.md) · [FTR-ASB-001](https://github.com/VictorKVS/FATHER-Agent-Reference-Architecture/blob/a02d31b3fed8bde99d725441b955fd467a7c7063/standards/FTR-ASB-001/CONTROL_CATALOG.md).
 
 MVP: локальная синтетика, сначала A0 (виртуальное освещение), далее обычное ПО и агент аналитических справок. Технологии и архитектура не выбраны, реализация отсутствует. Репозиторий публичный: не добавлять персональные данные, закрытые тексты/корпусы, секреты и ключи. Экономный режим.
+
+## Профессиональная методика и эталон
+[Реестр научных и профессиональных источников](docs/profession/RESEARCH_REGISTER.md) · [20 компетенций](docs/profession/COMPETENCY_MATRIX.md) · [Методика работы](docs/profession/WORKFLOW.md) · [Кейс A0, первый документ BA-D01](examples/A0/README.md).
